@@ -2,7 +2,7 @@ name: Ejecutar Cuentas_por_Cobrar.py cada hora a las 30
 
 on:
   schedule:
-    - cron: "53 9,11-16,18,20 * * 1-5"
+    - cron: "53 9,11-16,18,20 * * 1-5" # Lunes a viernes en UTC (equivale a 6, 8-13, 15, 17 en Chile UTC-3; ajustar si cambia el horario)
   workflow_dispatch: # Permite ejecución manual
 
 jobs:
